@@ -95,3 +95,7 @@ The fisherxy test shows that all races have a difference in favoring or not favo
 # Discussion and Conclusion
 
 <!--Discussion and conclusion here.  If you found a relationship be sure to consider whether the relationship occurs because one of the variavbles causes the other, or whether they perhasps are related for some other reason.  Watch the chapter 6 videos from the GeorgeTown videos collection.!-->
+
+To answer the question can we determine whether attitude towards capitol punishment is independent of race.   
+
+We reject the null hypothesis and conclude that there is a relationship between race and attitude towards capitol punishment. The graphical summary shows that white people are more likely to view capitol punishment favorably compared to other races. The odds ratio says that white people are around 1.5 times more likely to favor cappun than black people and around 1.2 times more likely than "other".  
